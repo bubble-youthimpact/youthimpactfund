@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T22:37:30Z",
+  "updated": "2026-11-30T08:01:57Z",
   "prices": {
     "GOOGL": {
       "price": 274.96,
@@ -86,46 +86,46 @@
       "previousClose": 151.95
     },
     "028260.KS": {
-      "price": 259000.0,
+      "price": 276000.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:12Z",
-      "previousClose": 258000.0
+      "time": "2026-11-30T06:30:10Z",
+      "previousClose": 246500.0
     },
     "000720.KS": {
-      "price": 71600.0,
+      "price": 75600.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:09Z",
-      "previousClose": 72700.0
+      "time": "2026-11-30T06:30:13Z",
+      "previousClose": 66300.0
     },
     "047040.KS": {
-      "price": 10400.0,
+      "price": 11120.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:26Z",
-      "previousClose": 10460.0
+      "time": "2026-11-30T06:30:24Z",
+      "previousClose": 9720.0
     },
     "375500.KS": {
-      "price": 45550.0,
+      "price": 45700.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:12Z",
-      "previousClose": 47000.0
+      "time": "2026-11-30T06:30:28Z",
+      "previousClose": 44100.0
     },
     "0080G0.KS": {
-      "price": 6700.0,
+      "price": 6955.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:30Z",
-      "previousClose": 6100.0
+      "time": "2026-11-30T06:30:02Z",
+      "previousClose": 5730.0
     },
     "294870.KS": {
-      "price": 23150.0,
+      "price": 23500.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:10Z",
-      "previousClose": 24200.0
+      "time": "2026-11-30T06:30:30Z",
+      "previousClose": 23150.0
     },
     "000880.KS": {
-      "price": 72500.0,
+      "price": 72800.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:29Z",
-      "previousClose": 66000.0
+      "time": "2026-11-30T06:30:30Z",
+      "previousClose": 63500.0
     },
     "FLUT": {
       "price": 71.43,
@@ -164,52 +164,52 @@
       "previousClose": 374.41
     },
     "007660.KS": {
-      "price": 68400.0,
+      "price": 75500.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:25Z",
-      "previousClose": 69600.0
+      "time": "2026-11-30T06:30:15Z",
+      "previousClose": 71200.0
     },
     "058470.KQ": {
-      "price": 52400.0,
+      "price": 53900.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:27Z",
-      "previousClose": 45350.0
+      "time": "2026-11-30T06:32:17Z",
+      "previousClose": 44700.0
     },
     "084370.KQ": {
-      "price": 76100.0,
+      "price": 79600.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:25Z",
-      "previousClose": 71000.0
+      "time": "2026-11-30T06:30:02Z",
+      "previousClose": 72200.0
     },
     "240810.KQ": {
-      "price": 69700.0,
+      "price": 73800.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:25Z",
+      "time": "2026-11-30T06:30:03Z",
       "previousClose": 65600.0
     },
     "039030.KQ": {
-      "price": 307000.0,
+      "price": 327000.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:04Z",
-      "previousClose": 288000.0
+      "time": "2026-11-30T06:30:18Z",
+      "previousClose": 290500.0
     },
     "005930.KS": {
-      "price": 179100.0,
+      "price": 191700.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:04Z",
-      "previousClose": 183100.0
+      "time": "2026-11-30T06:32:29Z",
+      "previousClose": 177500.0
     },
     "000660.KS": {
-      "price": 1110000.0,
+      "price": 1237000.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:19Z",
-      "previousClose": 1113000.0
+      "time": "2026-11-30T06:32:30Z",
+      "previousClose": 1085000.0
     },
     "016360.KS": {
-      "price": 74700.0,
+      "price": 81100.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:15Z",
-      "previousClose": 69200.0
+      "time": "2026-11-30T06:30:10Z",
+      "previousClose": 67600.0
     },
     "NVDA": {
       "price": 150.49,
@@ -218,22 +218,22 @@
       "previousClose": 145.98
     },
     "329180.KS": {
-      "price": 250500.0,
+      "price": 256500.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:09Z",
-      "previousClose": 247000.0
+      "time": "2026-11-30T06:30:10Z",
+      "previousClose": 238500.0
     },
     "214450.KQ": {
-      "price": 278500.0,
+      "price": 277500.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:13Z",
-      "previousClose": 275000.0
+      "time": "2026-11-30T06:30:28Z",
+      "previousClose": 273500.0
     },
     "042660.KS": {
-      "price": 44650.0,
+      "price": 46400.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:23Z",
-      "previousClose": 42100.0
+      "time": "2026-11-30T06:30:15Z",
+      "previousClose": 39900.0
     },
     "NFLX": {
       "price": 60.93,
@@ -308,34 +308,34 @@
       "previousClose": 55.96
     },
     "373220.KS": {
-      "price": 316500.0,
+      "price": 321000.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:05Z",
-      "previousClose": 299500.0
+      "time": "2026-11-30T06:30:13Z",
+      "previousClose": 291500.0
     },
     "03473K.KS": {
-      "price": 351000.0,
+      "price": 379500.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:19:45Z",
-      "previousClose": 345500.0
+      "time": "2026-11-30T06:30:26Z",
+      "previousClose": 336000.0
     },
     "001740.KS": {
-      "price": 5350.0,
+      "price": 5420.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:30Z",
-      "previousClose": 5020.0
+      "time": "2026-11-30T06:30:15Z",
+      "previousClose": 4770.0
     },
     "008060.KS": {
-      "price": 12510.0,
+      "price": 13150.0,
       "currency": "KRW",
-      "time": "2026-11-27T06:30:12Z",
-      "previousClose": 12340.0
+      "time": "2026-11-30T06:30:16Z",
+      "previousClose": 12090.0
     },
     "KRW=X": {
-      "price": 1333.0,
+      "price": 1327.58,
       "currency": "KRW",
-      "time": "2026-11-27T22:09:01Z",
-      "previousClose": 1344.31
+      "time": "2026-11-30T08:01:54Z",
+      "previousClose": 1341.02
     }
   }
 }
