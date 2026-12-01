@@ -21,8 +21,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Generate clean-URL pages, sitemap and 404
@@ -34,7 +34,15 @@ jobs:
           git add -A
           if git diff --cached --quiet; then
             echo "Pages already up to date."
-          else
-            git commit -m "Rebuild pages"
-            git push
+            exit 0
           fi
+          git commit -m "Rebuild pages"
+          # Someone may have pushed while this ran: pull their changes, then push (up to 5 tries).
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            echo "Push failed, retrying in $((i * 5))s..."
+            sleep $((i * 5))
+          done
+          echo "Could not push after 5 tries."
+          exit 1
