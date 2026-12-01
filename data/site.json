@@ -221,6 +221,71 @@
   ],
   "funds": [
     {
+      "slug": "health-access",
+      "manager": "Aiden Kim",
+      "name": "Health Access Fund",
+      "icon": "assets/funds/health-access.webp",
+      "totals": {
+        "usd": 7469.04,
+        "krw": 9892893.0,
+        "cashUsd": null,
+        "cashKrw": null
+      },
+      "sections": [
+        {
+          "title": "Investment Objectives",
+          "body": "[b]1. Expand Access to Healthcare[/b]\n\nInvest in companies that make essential healthcare more accessible, affordable, convenient, and equitable, particularly for populations that face barriers to traditional healthcare.\n\nThe fund will prioritize companies that can demonstrate measurable impact through:\n[ul][li]Number of patients or consumers served[/li][li]Reduction in healthcare costs[/li][li]Reduction in waiting times[/li][li]Geographic expansion of healthcare access[/li][li]Increased access for underserved populations[/li][li]Improved treatment adherence and health outcomes[/li][/ul]​\n\n[b]2. Solve the Structural Inefficiencies of the U.S. Healthcare System[/b]\n\nThe U.S. healthcare system is highly complex and expensive, with multiple layers between patients, providers, insurers, pharmacies, and pharmaceutical companies.\n\nThe fund seeks to invest in companies that simplify, bypass, or improve these inefficient structures. This includes companies working on:\n[ul][li]Direct-to-consumer healthcare[/li][li]Transparent medication pricing[/li][li]Digital healthcare delivery[/li][li]Telemedicine[/li][li]At-home diagnostics[/li][li]Medication distribution[/li][li]Healthcare navigation[/li][li]Lower-cost treatment models[/li][li]Technologies that reduce administrative costs[/li][/ul]​\n\n[b]3. Make Essential Healthcare Less Dependent on a Patient's Ability to Pay[/b]\n\nThe ultimate objective is to address a fundamental social problem: people should not become sicker—or die—simply because they cannot afford or access the healthcare they need.\n\nThe fund will therefore look for businesses that can reduce the relationship between income and access to essential healthcare. Rather than simply investing in companies that make healthcare more technologically advanced, the fund will prioritize companies that can answer a more fundamental question:\n\n[i]“Does this company make it possible for more people to receive the healthcare they need?”[/i]\n\n[b]4. Invest in Sustainable, Scalable Impact[/b]\n\nSocial impact should not depend entirely on donations or subsidies. The fund will seek companies whose business models allow them to generate financial returns while expanding healthcare access.\n\nThe ideal investment therefore has three characteristics:\n[b]Measurable healthcare impact + scalable business model + attractive financial returns[/b]\n\nThis is particularly important for the fund because a financially sustainable healthcare-access company can continue expanding its impact without relying entirely on philanthropic capital.\n\n[b]5. Measure Impact Through Quantifiable Outcomes[/b]\n\nThe fund should evaluate portfolio companies using measurable indicators rather than broad ESG statements. Potential KPIs include:\n[ul][li]Patients served[/li][li]New patients gaining access to care[/li][li]Average cost savings per patient[/li][li]Average reduction in waiting time[/li][li]Number of underserved or uninsured patients served[/li][li]Medication adherence[/li][li]Treatment completion rates[/li][li]Health outcomes[/li][li]Geographic coverage[/li][li]Revenue generated from affordable healthcare products/services[/li][/ul]"
+        },
+        {
+          "title": "Investment Strategy",
+          "body": "The strategy turns the Investment Objectives into measurable investment criteria.\n\n[ul][li][b]Healthcare Access:[/b] Invest in companies serving [b]100K+ patients annually[/b] or growing patient access by [b]10%+ per year[/b].[/li][li][b]Affordability:[/b] Prefer companies demonstrating [b]10%+ cost savings[/b] compared with traditional alternatives.[/li][li][b]Waiting Time:[/b] Target companies that can reduce access time by [b]25%+[/b].[/li][li][b]Treatment Outcomes:[/b] Prefer companies with [b]70%+ treatment adherence/completion[/b] where applicable.[/li][li][b]Financial Growth:[/b] Require approximately [b]15%+ annual revenue growth[/b] or a clear path to sustainable profitability.[/li][li][b]Scalability:[/b] Look for companies capable of expanding patients/customers by [b]10–15%+ annually[/b].[/li][li][b]Impact Measurement:[/b] Review the same [b]10 KPIs annually[/b]: patients served, new access, cost savings, waiting time, underserved patients, adherence, completion, health outcomes, geographic coverage, and affordable-care revenue.[/li][/ul]​\n\n[b]Simple Investment Rule[/b]\nInvest when a company demonstrates: [b]Measurable Healthcare Impact + 15%+ Financial Growth + Scalable Business Model[/b]"
+        },
+        {
+          "title": "Investment Strategy: Guardant Health Evaluation",
+          "body": "[ul][li][b]Healthcare Access:[/b] Expands access to cancer screening and personalized treatment through blood-based testing.[/li][li][b]Affordability:[/b] May reduce testing costs, but 10%+ savings are not yet established.[/li][li][b]Waiting Time:[/b] Offers less invasive testing, but a 25%+ reduction in waiting time is unverified.[/li][li][b]Treatment Outcomes:[/b] Helps doctors select targeted treatments, but 70%+ adherence is unverified.[/li][li][b]Financial Growth:[/b] 2025 revenue grew approximately 33%, exceeding the 15% target.[/li][li][b]Scalability:[/b] Growing demand for oncology and Shield screening tests supports expansion.[/li][/ul]​\n\n[b]Impact Measurement: 10 KPIs[/b]\n[ol][li]Patients served[/li][li]New patient access[/li][li]Cost savings[/li][li]Waiting time[/li][li]Underserved patients[/li][li]Treatment adherence[/li][li]Treatment completion[/li][li]Health outcomes[/li][li]Geographic coverage[/li][li]Affordable-care revenue[/li][/ol]​\n\n[b]Final Investment Assessment[/b]\nGuardant Health is a promising healthcare investment candidate because of its strong revenue growth, expanding cancer screening access, and scalable technology. However, affordability, treatment outcomes, and long-term profitability require further evaluation.\n\n[b]Conclusion:[/b] Guardant Health meets the financial growth and scalability targets but needs stronger evidence of measurable healthcare impact."
+        },
+        {
+          "title": "Reports",
+          "body": "[ul][li][url=https://drive.google.com/file/d/1SBsequI9B-WSGvcmf_U5b6m3wQ5Dp2lv/view?usp=sharing]GoodRx Investment Report[/url][/li][li][url=https://drive.google.com/file/d/1trjUVV4XnjQLyZFz_YfNIkcYSeLVYFc-/view?usp=sharing]Guardant Health Investment Report[/url][/li][li][url=https://drive.google.com/file/d/1ZW2kTv0ti2t_8vynSo9A69KIQ_TXIwzl/view?usp=sharing]Hims & Hers Investment Report[/url][/li][/ul]"
+        }
+      ],
+      "currency": "USD",
+      "holdings": [
+        {
+          "symbol": "HIMS",
+          "name": "Hims & Hers Health, Inc.",
+          "purchase": 15.23,
+          "shares": 124,
+          "currency": "USD",
+          "url": "https://finance.yahoo.com/quote/HIMS/"
+        },
+        {
+          "symbol": "GH",
+          "name": "Guardant Health, Inc.",
+          "purchase": 164.89,
+          "shares": 11,
+          "currency": "USD",
+          "url": "https://finance.yahoo.com/quote/GH/"
+        },
+        {
+          "symbol": "GDRX",
+          "name": "GoodRx Holdings, Inc.",
+          "purchase": 2.35,
+          "shares": 803,
+          "currency": "USD",
+          "url": "https://finance.yahoo.com/quote/GDRX/"
+        },
+        {
+          "symbol": "TEM",
+          "name": "Tempus AI, Inc.",
+          "purchase": 58.74,
+          "shares": 32,
+          "currency": "USD",
+          "url": "https://finance.yahoo.com/quote/TEM/"
+        }
+      ]
+    },
+    {
       "slug": "fund-x",
       "manager": "Jihoo An",
       "name": "FUND X",
