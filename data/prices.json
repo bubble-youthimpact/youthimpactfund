@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:51:58Z",
+  "updated": "2026-12-23T13:36:59Z",
   "prices": {
     "GOOGL": {
       "price": 289.92,
@@ -110,45 +110,45 @@
       "previousClose": 138.19
     },
     "028260.KS": {
-      "price": 318000.0,
+      "price": 318500.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:33Z",
+      "time": "2026-12-23T06:30:06Z",
       "previousClose": 281500.0
     },
     "000720.KS": {
-      "price": 90900.0,
+      "price": 91400.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:34Z",
+      "time": "2026-12-23T06:30:06Z",
       "previousClose": 75400.0
     },
     "047040.KS": {
       "price": 11760.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:34Z",
+      "time": "2026-12-23T06:30:15Z",
       "previousClose": 11120.0
     },
     "375500.KS": {
       "price": 51400.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:35Z",
+      "time": "2026-12-23T06:30:25Z",
       "previousClose": 46400.0
     },
     "0080G0.KS": {
-      "price": 7490.0,
+      "price": 7475.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:24Z",
+      "time": "2026-12-23T06:30:11Z",
       "previousClose": 6850.0
     },
     "294870.KS": {
       "price": 26950.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:35Z",
+      "time": "2026-12-23T06:30:30Z",
       "previousClose": 24850.0
     },
     "000880.KS": {
-      "price": 97300.0,
+      "price": 98100.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:36Z",
+      "time": "2026-12-23T06:30:02Z",
       "previousClose": 89900.0
     },
     "FLUT": {
@@ -188,51 +188,51 @@
       "previousClose": 366.18
     },
     "007660.KS": {
-      "price": 73900.0,
+      "price": 74100.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:41Z",
+      "time": "2026-12-23T06:30:27Z",
       "previousClose": 76600.0
     },
     "058470.KQ": {
-      "price": 52400.0,
+      "price": 52800.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:35Z",
+      "time": "2026-12-23T06:30:12Z",
       "previousClose": 52800.0
     },
     "084370.KQ": {
-      "price": 69900.0,
+      "price": 70800.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:40Z",
+      "time": "2026-12-23T06:30:18Z",
       "previousClose": 74400.0
     },
     "240810.KQ": {
-      "price": 69700.0,
+      "price": 70400.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:41Z",
+      "time": "2026-12-23T06:30:23Z",
       "previousClose": 71200.0
     },
     "039030.KQ": {
-      "price": 293000.0,
+      "price": 296000.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:43Z",
+      "time": "2026-12-23T06:30:16Z",
       "previousClose": 298000.0
     },
     "005930.KS": {
-      "price": 180100.0,
+      "price": 180800.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:44Z",
+      "time": "2026-12-23T06:30:22Z",
       "previousClose": 174000.0
     },
     "000660.KS": {
       "price": 1177000.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:44Z",
+      "time": "2026-12-23T06:30:04Z",
       "previousClose": 1176000.0
     },
     "016360.KS": {
-      "price": 80500.0,
+      "price": 80600.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:45Z",
+      "time": "2026-12-23T06:30:16Z",
       "previousClose": 75000.0
     },
     "NVDA": {
@@ -242,21 +242,21 @@
       "previousClose": 119.22
     },
     "329180.KS": {
-      "price": 282000.0,
+      "price": 282500.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:46Z",
+      "time": "2026-12-23T06:30:28Z",
       "previousClose": 264000.0
     },
     "214450.KQ": {
-      "price": 231500.0,
+      "price": 229500.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:45Z",
+      "time": "2026-12-23T06:30:07Z",
       "previousClose": 243500.0
     },
     "042660.KS": {
-      "price": 53000.0,
+      "price": 52800.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:46Z",
+      "time": "2026-12-23T06:30:01Z",
       "previousClose": 51800.0
     },
     "NFLX": {
@@ -332,33 +332,33 @@
       "previousClose": 54.7
     },
     "373220.KS": {
-      "price": 351000.0,
+      "price": 349500.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:52Z",
+      "time": "2026-12-23T06:30:09Z",
       "previousClose": 359500.0
     },
     "03473K.KS": {
-      "price": 372000.0,
+      "price": 372500.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:22:23Z",
+      "time": "2026-12-23T06:30:19Z",
       "previousClose": 371000.0
     },
     "001740.KS": {
       "price": 5980.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:52Z",
+      "time": "2026-12-23T06:30:18Z",
       "previousClose": 5650.0
     },
     "008060.KS": {
-      "price": 13190.0,
+      "price": 13320.0,
       "currency": "KRW",
-      "time": "2026-12-23T05:31:51Z",
+      "time": "2026-12-23T06:30:15Z",
       "previousClose": 12940.0
     },
     "KRW=X": {
-      "price": 1338.83,
+      "price": 1338.68,
       "currency": "KRW",
-      "time": "2026-12-23T05:51:47Z",
+      "time": "2026-12-23T13:34:06Z",
       "previousClose": 1353.2
     }
   }
