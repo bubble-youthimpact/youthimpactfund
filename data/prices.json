@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:54:05Z",
+  "updated": "2026-12-25T00:02:31Z",
   "prices": {
     "GOOGL": {
       "price": 292.91,
@@ -23,7 +23,7 @@
       "price": 35.88,
       "currency": "USD",
       "time": "2026-12-23T21:00:02Z",
-      "previousClose": 34.82
+      "previousClose": 36.48
     },
     "C": {
       "price": 112.22,
@@ -356,10 +356,10 @@
       "previousClose": 13130.0
     },
     "KRW=X": {
-      "price": 1333.62,
+      "price": 1332.97,
       "currency": "KRW",
-      "time": "2026-12-24T19:54:04Z",
-      "previousClose": 1338.8
+      "time": "2026-12-25T00:02:26Z",
+      "previousClose": 1342.4
     }
   }
 }
