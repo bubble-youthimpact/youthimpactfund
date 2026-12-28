@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-28T16:32:53Z",
+  "updated": "2026-12-28T23:43:59Z",
   "prices": {
     "GOOGL": {
-      "price": 288.63,
+      "price": 290.16,
       "currency": "USD",
-      "time": "2026-12-28T16:32:08Z",
+      "time": "2026-12-28T21:00:01Z",
       "previousClose": 282.49
     },
     "META": {
-      "price": 726.315,
+      "price": 729.11,
       "currency": "USD",
-      "time": "2026-12-28T16:32:10Z",
+      "time": "2026-12-28T21:00:01Z",
       "previousClose": 712.46
     },
     "MSFT": {
-      "price": 464.49,
+      "price": 463.73,
       "currency": "USD",
-      "time": "2026-12-28T16:32:00Z",
+      "time": "2026-12-28T21:00:01Z",
       "previousClose": 452.15
     },
     "BEPC": {
@@ -26,87 +26,87 @@
       "previousClose": 36.48
     },
     "C": {
-      "price": 111.535,
+      "price": 112.05,
       "currency": "USD",
-      "time": "2026-12-28T16:32:10Z",
+      "time": "2026-12-28T21:03:31Z",
       "previousClose": 110.44
     },
     "DIS": {
-      "price": 135.045,
+      "price": 135.3,
       "currency": "USD",
-      "time": "2026-12-28T16:32:10Z",
+      "time": "2026-12-28T21:01:18Z",
       "previousClose": 129.12
     },
     "GE": {
-      "price": 358.805,
+      "price": 359.23,
       "currency": "USD",
-      "time": "2026-12-28T16:32:11Z",
+      "time": "2026-12-28T21:00:03Z",
       "previousClose": 339.44
     },
     "GM": {
-      "price": 90.994,
+      "price": 90.83,
       "currency": "USD",
-      "time": "2026-12-28T16:32:12Z",
+      "time": "2026-12-28T21:00:01Z",
       "previousClose": 85.1
     },
     "TSM": {
-      "price": 343.43,
+      "price": 348.03,
       "currency": "USD",
-      "time": "2026-12-28T16:32:13Z",
+      "time": "2026-12-28T21:00:02Z",
       "previousClose": 355.06
     },
     "XPEV": {
-      "price": 9.105,
+      "price": 9.07,
       "currency": "USD",
-      "time": "2026-12-28T16:32:14Z",
+      "time": "2026-12-28T21:01:51Z",
       "previousClose": 9.35
     },
     "HIMS": {
-      "price": 12.68,
+      "price": 12.83,
       "currency": "USD",
-      "time": "2026-12-28T16:32:13Z",
+      "time": "2026-12-28T21:00:03Z",
       "previousClose": 13.31
     },
     "GH": {
-      "price": 173.68,
+      "price": 175.23,
       "currency": "USD",
-      "time": "2026-12-28T16:32:10Z",
+      "time": "2026-12-28T21:00:01Z",
       "previousClose": 175.98
     },
     "GDRX": {
-      "price": 2.085,
+      "price": 2.08,
       "currency": "USD",
-      "time": "2026-12-28T16:32:12Z",
+      "time": "2026-12-28T21:00:01Z",
       "previousClose": 2.03
     },
     "TEM": {
-      "price": 64.29,
+      "price": 65.79,
       "currency": "USD",
-      "time": "2026-12-28T16:32:19Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 67.71
     },
     "IONQ": {
-      "price": 29.17,
+      "price": 29.57,
       "currency": "USD",
-      "time": "2026-12-28T16:32:19Z",
+      "time": "2026-12-28T21:00:02Z",
       "previousClose": 36.72
     },
     "SPCX": {
-      "price": 154.21,
+      "price": 154.47,
       "currency": "USD",
-      "time": "2026-12-28T16:32:19Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 154.0
     },
     "RKLB": {
-      "price": 53.808,
+      "price": 54.205,
       "currency": "USD",
-      "time": "2026-12-28T16:32:20Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 59.93
     },
     "FSLR": {
-      "price": 149.62,
+      "price": 149.97,
       "currency": "USD",
-      "time": "2026-12-28T16:32:14Z",
+      "time": "2026-12-28T21:00:01Z",
       "previousClose": 149.51
     },
     "028260.KS": {
@@ -152,39 +152,39 @@
       "previousClose": 90800.0
     },
     "FLUT": {
-      "price": 73.045,
+      "price": 74.25,
       "currency": "USD",
-      "time": "2026-12-28T16:32:20Z",
+      "time": "2026-12-28T21:00:02Z",
       "previousClose": 71.05
     },
     "TKO": {
-      "price": 225.63,
+      "price": 225.37,
       "currency": "USD",
-      "time": "2026-12-28T16:32:27Z",
+      "time": "2026-12-28T21:00:02Z",
       "previousClose": 212.88
     },
     "NKE": {
-      "price": 33.4,
+      "price": 33.69,
       "currency": "USD",
-      "time": "2026-12-28T16:32:23Z",
+      "time": "2026-12-28T21:00:02Z",
       "previousClose": 31.75
     },
     "SRAD": {
-      "price": 13.475,
+      "price": 13.58,
       "currency": "USD",
-      "time": "2026-12-28T16:31:50Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 13.05
     },
     "GOOG": {
-      "price": 284.42,
+      "price": 285.76,
       "currency": "USD",
-      "time": "2026-12-28T16:32:29Z",
+      "time": "2026-12-28T21:00:01Z",
       "previousClose": 278.61
     },
     "TSLA": {
-      "price": 382.336,
+      "price": 385.83,
       "currency": "USD",
-      "time": "2026-12-28T16:32:31Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 393.33
     },
     "007660.KS": {
@@ -236,9 +236,9 @@
       "previousClose": 77200.0
     },
     "NVDA": {
-      "price": 140.28,
+      "price": 141.85,
       "currency": "USD",
-      "time": "2026-12-28T16:32:37Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 141.22
     },
     "329180.KS": {
@@ -260,75 +260,75 @@
       "previousClose": 53000.0
     },
     "NFLX": {
-      "price": 64.575,
+      "price": 64.6,
       "currency": "USD",
-      "time": "2026-12-28T16:32:37Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 61.53
     },
     "SPOT": {
-      "price": 617.74,
+      "price": 619.51,
       "currency": "USD",
-      "time": "2026-12-28T16:32:11Z",
+      "time": "2026-12-28T21:00:02Z",
       "previousClose": 598.79
     },
     "SGOV": {
-      "price": 100.38,
+      "price": 100.37,
       "currency": "USD",
-      "time": "2026-12-28T16:32:40Z",
+      "time": "2026-12-28T21:00:44Z",
       "previousClose": 100.29
     },
     "GLD": {
-      "price": 328.695,
+      "price": 329.02,
       "currency": "USD",
-      "time": "2026-12-28T16:32:40Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 333.99
     },
     "SLV": {
-      "price": 37.675,
+      "price": 37.72,
       "currency": "USD",
-      "time": "2026-12-28T16:32:40Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 38.51
     },
     "DBC": {
-      "price": 28.005,
+      "price": 28.07,
       "currency": "USD",
-      "time": "2026-12-28T16:32:28Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 29.17
     },
     "GLDM": {
-      "price": 70.975,
+      "price": 71.05,
       "currency": "USD",
-      "time": "2026-12-28T16:32:41Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 72.12
     },
     "KBWB": {
-      "price": 79.58,
+      "price": 79.59,
       "currency": "USD",
-      "time": "2026-12-28T16:32:38Z",
+      "time": "2026-12-28T21:00:01Z",
       "previousClose": 79.12
     },
     "LULU": {
-      "price": 98.229,
+      "price": 99.08,
       "currency": "USD",
-      "time": "2026-12-28T16:32:44Z",
+      "time": "2026-12-28T21:00:01Z",
       "previousClose": 90.66
     },
     "KXI": {
-      "price": 71.265,
+      "price": 71.09,
       "currency": "USD",
-      "time": "2026-12-28T16:26:15Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 69.88
     },
     "XPH": {
-      "price": 67.74,
+      "price": 67.67,
       "currency": "USD",
-      "time": "2026-12-28T16:32:34Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 68.99
     },
     "IFRA": {
-      "price": 58.28,
+      "price": 58.25,
       "currency": "USD",
-      "time": "2026-12-28T16:32:43Z",
+      "time": "2026-12-28T21:00:00Z",
       "previousClose": 56.7
     },
     "373220.KS": {
@@ -356,9 +356,9 @@
       "previousClose": 13050.0
     },
     "KRW=X": {
-      "price": 1337.87,
+      "price": 1337.9,
       "currency": "KRW",
-      "time": "2026-12-28T15:43:07Z",
+      "time": "2026-12-28T23:43:38Z",
       "previousClose": 1331.51
     }
   }
