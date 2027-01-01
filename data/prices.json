@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:51:32Z",
+  "updated": "2027-01-01T06:39:50Z",
   "prices": {
     "GOOGL": {
       "price": 281.25,
@@ -356,9 +356,9 @@
       "previousClose": 12990.0
     },
     "KRW=X": {
-      "price": 1330.31,
+      "price": 1326.8,
       "currency": "KRW",
-      "time": "2026-12-31T23:18:56Z",
+      "time": "2027-01-01T06:16:57Z",
       "previousClose": 1333.25
     }
   }
